@@ -1,0 +1,13 @@
+# Gizli bilgiler: GitHub'a gönderilmez
+site/private/config.php
+site/private/setup-token.txt
+site/private/login-attempts.json
+site/private/messages.json
+site/private/backups/
+site/private/*.tmp-*
+site/data/*.tmp-*
+
+# Sistem dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store

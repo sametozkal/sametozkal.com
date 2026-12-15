@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Samet Özkal</title>
+  <meta name="description" content="">
+  <meta name="theme-color" content="#0a0d14">
+  <link rel="icon" href="uploads/images/imza-siyah.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    // Tema tercihini sayfa çizilmeden uygula (yanıp sönmeyi önler)
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <canvas id="bg-net" aria-hidden="true"></canvas>
+
+  <!-- Aşağı kaydırınca üstten kayarak gelen ince menü -->
+  <div class="minibar" id="minibar">
+    <a href="#home" class="brand" aria-label="Ana sayfa">
+      <img class="logo logo-dark" alt="Samet Özkal imza" id="mini-logo-dark">
+      <img class="logo logo-light" alt="Samet Özkal imza" id="mini-logo-light">
+    </a>
+  </div>
+
+  <header class="top" id="top">
+    <a href="#home" class="brand" aria-label="Ana sayfa">
+      <img class="logo logo-dark" alt="Samet Özkal imza" id="logo-dark">
+      <img class="logo logo-light" alt="Samet Özkal imza" id="logo-light">
+    </a>
+    <div class="nav-row" id="nav-row">
+    <nav class="nav" id="nav">
+      <div class="nav-side nav-left">
+        <a class="nav-icon nav-li" href="#" target="_blank" rel="noopener" aria-label="LinkedIn profilim"></a>
+      </div>
+      <div class="nav-links">
+        <a href="#dokumanlar" data-nav="documents"></a>
+        <a href="#projeler" data-nav="projects"></a>
+        <a href="#hakkimda" data-nav="about"></a>
+        <a href="#iletisim" data-nav="contact"></a>
+      </div>
+      <div class="nav-side nav-actions">
+        <button class="nav-icon js-theme" type="button" aria-label="Temayı değiştir"></button>
+      </div>
+    </nav>
+    <a class="btn btn-cv" id="cv-btn" href="#"></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner reveal">
+        <span class="eyebrow" id="hero-eyebrow"></span>
+        <h1 id="hero-title"></h1>
+        <p class="lead" id="hero-subtitle"></p>
+        <div class="hero-cta">
+          <a href="#dokumanlar" class="btn btn-primary" id="hero-cta1"></a>
+          <a href="#iletisim" class="btn btn-ghost" id="hero-cta2"></a>
+        </div>
+      </div>
+      <a href="#dokumanlar" class="scroll-hint" aria-label="Aşağı kaydır"><span></span></a>
+    </section>
+
+    <section class="section documents" id="dokumanlar">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" id="documents-eyebrow"></span>
+          <h2 id="documents-title"></h2>
+          <p class="lead" id="documents-intro"></p>
+        </div>
+        <div class="card-grid" id="document-list"></div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projeler">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" id="projects-eyebrow"></span>
+          <h2 id="projects-title"></h2>
+          <p class="lead" id="projects-intro"></p>
+        </div>
+        <div class="card-grid" id="project-list"></div>
+      </div>
+    </section>
+
+    <section class="section about" id="hakkimda">
+      <div class="wrap about-grid">
+        <aside class="about-photo reveal">
+          <div class="photo-frame">
+            <img id="about-photo" alt="">
+            <div class="photo-badge">
+              <strong id="about-name"></strong>
+              <span id="about-role"></span>
+            </div>
+          </div>
+        </aside>
+        <div class="about-body">
+          <div class="section-head reveal">
+            <span class="eyebrow" id="about-eyebrow"></span>
+            <h2 id="about-title"></h2>
+          </div>
+          <div class="about-intro rich reveal" id="about-intro"></div>
+          <div id="about-blocks"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="iletisim">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow" id="contact-eyebrow"></span>
+          <h2 id="contact-title"></h2>
+          <p class="lead" id="contact-text"></p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-cards reveal" id="contact-cards"></div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3 id="form-title"></h3>
+            <div class="row2">
+              <label><span>Adınız</span><input name="name" required maxlength="100" autocomplete="name"></label>
+              <label><span>E-posta</span><input name="email" type="email" required maxlength="200" autocomplete="email"></label>
+            </div>
+            <label><span>Konu</span><input name="subject" maxlength="200"></label>
+            <label><span>Mesajınız</span><textarea name="message" rows="5" required maxlength="5000"></textarea></label>
+            <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn-primary" type="submit"><span>Gönder</span></button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p id="footer-text"></p>
+      <a href="#home" class="to-top" aria-label="Başa dön"></a>
+    </div>
+  </footer>
+
+  <!-- Kart detayı (proje / doküman) -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="icon-btn modal-close" id="modal-close" aria-label="Kapat" data-close></button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Tam ekran PDF görüntüleyici -->
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lb-bar">
+      <strong id="lb-title"></strong>
+      <span class="lb-count" id="lb-count"></span>
+      <a id="lb-open" target="_blank" rel="noopener" class="icon-btn" aria-label="Yeni sekmede aç"></a>
+      <button class="icon-btn" id="lb-close" aria-label="Kapat"></button>
+    </div>
+    <div class="lb-stage" id="lb-stage"></div>
+  </div>
+
+  <script src="assets/icons.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

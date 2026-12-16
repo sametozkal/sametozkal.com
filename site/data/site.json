@@ -1,274 +1,275 @@
 {
-  "settings": {
-    "siteTitle": "Samet Özkal | Microsoft Sistemleri & Network",
-    "metaDescription": "Samet Özkal - Microsoft sistemleri, Windows Server, Active Directory ve network alanında çalışan IT uzmanı. Projeler, hakkımda ve iletişim.",
-    "logoForDark": "uploads/images/imza-beyaz.png",
-    "logoForLight": "uploads/images/imza-siyah.png",
-    "accentColor": "#3b82f6",
-    "defaultTheme": "dark",
-    "aboutAlwaysLight": true,
-    "linkedin": "https://www.linkedin.com/in/sametozkal/",
-    "showFloatingLinkedin": true,
-    "cvFile": ""
-  },
-  "nav": {
-    "projects": "Projeler",
-    "documents": "Dokümanlar",
-    "about": "Hakkımda",
-    "contact": "İletişim",
-    "cv": "CV İndir",
-    "cvMissing": "CV yakında eklenecek"
-  },
-  "hero": {
-    "eyebrow": "IT Uzmanı",
-    "title": "Microsoft Sistemleri & Network",
-    "subtitle": "Windows Server, Active Directory, DNS, DHCP ve ağ altyapıları üzerine çalışıyor; öğrendiklerimi uygulamalı dokümanlara dönüştürüyorum.",
-    "tags": [
-      "Windows Server",
-      "Active Directory",
-      "GPO",
-      "DNS & DHCP",
-      "Routing & VPN",
-      "Linux"
-    ],
-    "primaryCta": "Çalışmalarımı İncele",
-    "secondaryCta": "İletişime Geç"
-  },
-  "projects": {
-    "enabled": false,
-    "eyebrow": "Çalışmalarım",
-    "title": "Projeler",
-    "intro": "Geliştirdiğim yazılım projeleri. Şirketinizde kullanmak veya uyarlamak isterseniz benimle iletişime geçebilirsiniz.",
-    "detailLabel": "İncele",
-    "ctaTitle": "Bu projeyi şirketinizde kullanmak ister misiniz?",
-    "ctaText": "Kurulum, uyarlama veya demo için bana yazın; ihtiyacınıza göre birlikte planlayalım.",
-    "ctaLabel": "Bu proje için iletişime geç",
-    "items": [
-      {
-        "id": "sp1",
-        "active": true,
-        "title": "Kurumsal Ticket Sistemi",
-        "summary": "Bulut ortamında çalışan, kurum içi destek taleplerini tek yerden yöneten ticket sistemi.",
-        "description": "Kurum içindeki IT ve destek taleplerinin e-posta, telefon ve mesajlar arasında kaybolmaması için geliştirdiğim, **bulut ortamında** çalışan bir talep (ticket) yönetim sistemi.\n\n*Bu açıklamayı yönetim panelinden kendi projenize göre düzenleyin.*",
-        "features": [
-          "Talep oluşturma ve takip",
-          "Taleplerin ekip üyelerine atanması",
-          "Durum ve öncelik yönetimi",
-          "Bildirimler",
-          "Raporlama"
-        ],
-        "tech": [
-          "Cloud"
-        ],
-        "cover": "",
-        "icon": "ticket",
-        "link": "",
-        "date": "2026"
-      }
-    ]
-  },
-  "about": {
-    "eyebrow": "Tanışalım",
-    "title": "Hakkımda",
-    "photo": "uploads/images/profil.jpeg",
-    "name": "Samet Özkal",
-    "role": "Microsoft Sistemleri & Network",
-    "intro": "Merhaba! Ben Samet. IT sektöründe **Microsoft sistemleri** ve **network** alanında çalışıyorum. Sistemlerin sorunsuz, güvenli ve düzenli çalışmasını sağlamak en sevdiğim iş.",
-    "blocks": [
-      {
-        "type": "highlights",
-        "items": [
-          {
-            "icon": "server",
-            "title": "Windows Server",
-            "text": "Kurulum, rol yönetimi ve günlük sistem yönetimi."
-          },
-          {
-            "icon": "users",
-            "title": "Active Directory",
-            "text": "Domain, kullanıcı, grup ve GPO yönetimi."
-          },
-          {
-            "icon": "network",
-            "title": "Network",
-            "text": "DNS, DHCP, Routing ve VPN yapılandırmaları."
-          },
-          {
-            "icon": "terminal",
-            "title": "Linux",
-            "text": "Ubuntu, Apache, SSH ve SSL ile sunucu yönetimi."
-          }
-        ],
-        "active": true
-      },
-      {
-        "type": "stats",
-        "title": "",
-        "items": [
-          {
-            "value": "4",
-            "label": "Teknik doküman"
-          },
-          {
-            "value": "120+",
-            "label": "Sayfa uygulamalı anlatım"
-          },
-          {
-            "value": "2",
-            "label": "Platform: Windows & Linux"
-          }
-        ],
-        "active": true
-      },
-      {
-        "type": "text",
-        "title": "Nasıl çalışırım?",
-        "text": "Bir sistemi kurmak kadar onu **anlaşılır şekilde belgelemenin** de önemli olduğuna inanıyorum. Bu yüzden üzerinde çalıştığım konuları adım adım, ekran görüntüleriyle anlatan dokümanlar hazırlıyorum.",
-        "active": true
-      },
-      {
-        "type": "quote",
-        "text": "İyi bir altyapı fark edilmez; sadece her şey çalışır.",
-        "author": "Samet Özkal",
-        "active": true
-      },
-      {
-        "type": "skills",
-        "title": "Yetkinlikler",
-        "items": [
-          {
-            "name": "Windows Server",
-            "level": 85
-          },
-          {
-            "name": "Active Directory & GPO",
-            "level": 85
-          },
-          {
-            "name": "DNS / DHCP",
-            "level": 80
-          },
-          {
-            "name": "Routing & VPN",
-            "level": 70
-          },
-          {
-            "name": "Linux (Ubuntu)",
-            "level": 65
-          }
-        ],
-        "active": false
-      },
-      {
-        "type": "timeline",
-        "title": "Yolculuğum",
-        "items": [
-          {
-            "date": "2023 - 2024",
-            "title": "Lokman Hekim Üniversitesi",
-            "text": "● Teknik servis, Arıza tespit , Bilgisayar tamiri, yazıcı ve Pc lab. kurulumu, bakımı\n● Network sistemleri arıza tespit, kurulumu, bakımı\n● LAN, WAN, yapısal kablolama, ağ yönetim yazılımları, internet, ağ aktif cihazlarının kullanımı, kurulumu, bakımı\n● Mail kurulumu ve yönetimi\n● TCP/IP, Routing, LAN, Firewall, WAN ve VPN"
-          },
-          {
-            "date": "2024 - Halen",
-            "title": "Desmer Güvenlik Hizmetleri",
-            "text": "● Windows Server 2019 kurulumu\n● Active Directory kurulumu, User, Group, OU yapılandırması\n● DNS, DHCP Kurulumu\n● GPO Yapılandırması\n● Server 2016 - 2019 Upgrade\n● File Server Kurulumu, DFS Replikasyon\n● IIS Kurulumu\n● PPTP , L2TP VPN Kurulumu ve Bağlantısı\n● Windows, Mac İşletim sisteminde oluşabilecek problem çözümleri\n● Kabinet kurulumu, rj45, keystone kablolama\n● POE Access point kurulumu \n● Pc donanım oluşan problem çözümleri (Disk,Ram değişimleri)"
-          }
-        ],
-        "active": true
-      }
-    ]
-  },
-  "contact": {
-    "eyebrow": "Bir mesaj uzağınızdayım",
-    "title": "İletişim",
-    "text": "Bir proje, iş fırsatı ya da sadece merhaba demek için bana yazabilirsiniz.",
-    "email": "sametozkal@gmail.com",
-    "linkedin": "https://www.linkedin.com/in/sametozkal/",
-    "location": "Türkiye",
-    "formEnabled": true,
-    "formTitle": "Mesaj gönderin",
-    "formSuccess": "Teşekkürler! Mesajınız bana ulaştı, en kısa sürede dönüş yapacağım."
-  },
-  "footer": {
-    "text": "© 2026 Samet Özkal. Tüm hakları saklıdır."
-  },
-  "documents": {
-    "enabled": true,
-    "eyebrow": "Teknik yazılarım",
-    "title": "Dokümanlar",
-    "intro": "Hazırladığım uygulamalı teknik dokümanlar. Bir karta tıklayarak dokümanı sayfa sayfa okuyabilir veya yeni sekmede açabilirsiniz.",
-    "openLabel": "Yeni sekmede aç",
-    "items": [
-      {
-        "active": true,
-        "id": "p1",
-        "title": "Active Directory, GPO, DNS, Routing, VPN ve DHCP",
-        "summary": "Windows Server 2019 üzerinde kurumsal bir Microsoft altyapısının temel servisleri: 45 sayfalık uygulamalı rehber.",
-        "description": "Sysprep ile başlayıp Active Directory kurulumu ve istemcileri domaine dahil etmeye kadar ilerleyen bu çalışmada; **GPO** ile güvenlik ayarları, oturum izinleri, Restricted Groups, Folder Redirection ve Firewall yapılandırmalarını, **DNS** tarafında Forward/Reverse Lookup Zone, Forwarder, Secondary ve AD Integrated Zone kavramlarını anlattım.\n\nAyrıca RRAS ile **Routing**, Client-to-Site **VPN** senaryosu, RADIUS kavramı ve **DHCP** (Relay Agent, Split Scope, Failover, Super Scope, Multicast Scope, yedekleme) konularını adım adım ele aldım.",
+    "settings": {
+        "siteTitle": "Samet Özkal | IT",
+        "metaDescription": "Samet Özkal - Microsoft sistemleri, Windows Server, Active Directory ve network alanında çalışan IT uzmanı. Projeler, hakkımda ve iletişim.",
+        "logoForDark": "uploads/images/imza-beyaz.png",
+        "logoForLight": "uploads/images/imza-siyah.png",
+        "accentColor": "#3b82f6",
+        "defaultTheme": "dark",
+        "aboutAlwaysLight": true,
+        "linkedin": "https://www.linkedin.com/in/sametozkal/",
+        "showFloatingLinkedin": true,
+        "cvFile": ""
+    },
+    "nav": {
+        "projects": "Projeler",
+        "documents": "Dokümanlar",
+        "about": "Hakkımda",
+        "contact": "İletişim",
+        "cv": "CV İndir",
+        "cvMissing": "CV yakında eklenecek"
+    },
+    "hero": {
+        "eyebrow": "Information Technology ",
+        "title": "Microsoft Sistemleri & Network",
+        "subtitle": "◉ Microsoft Servisleri ( Active Directory, Dns, Dhcp, IIS, File Server, WSUS )  ◉ Ubuntu Server (Apache, Nginx, Samba) ◉ HelpDesk ◉ Yedekleme ◉Sanallaştırma\n◉ Ağ sistemleri, Network cihazları kurulum ve bakım.",
         "tags": [
-          "Windows Server 2019",
-          "Active Directory",
-          "GPO",
-          "DNS",
-          "Routing & VPN",
-          "DHCP"
+            "Windows Server",
+            "Active Directory",
+            "GPO",
+            "DNS & DHCP",
+            "Routing & VPN",
+            "Linux"
         ],
-        "pdf": "uploads/projects/active-directory-gpo-dns-routing-vpn-dhcp.pdf",
-        "date": "2026",
-        "cover": ""
-      },
-      {
-        "active": true,
-        "id": "p2",
-        "title": "Windows Server'da Temel Yönetim",
-        "summary": "Windows Server 2016 kurulumundan domain yönetimine, yedeklemeye kadar temel sistem yönetimi.",
-        "description": "Active Directory'nin neden tercih edildiğini anlatarak başlayan bu dokümanda Windows Server 2016 kurulumu, AD kurulumu ve kurulum sonrası yapılması gerekenler, bilgisayarı domaine dahil etme, **OU, kullanıcı ve grup yönetimi**, GPO kavramı ve örnek yapılandırmalar, **Roaming Profile**, **Read-Only Domain Controller** kurulumu ve **Backup & Recovery** yapısı yer alıyor.",
-        "tags": [
-          "Windows Server 2016",
-          "Active Directory",
-          "OU & Kullanıcı Yönetimi",
-          "RODC",
-          "Backup & Recovery"
-        ],
-        "pdf": "uploads/projects/windows-server-temel-yonetim.pdf",
-        "date": "2026",
-        "cover": ""
-      },
-      {
-        "active": true,
-        "id": "p3",
-        "title": "Ubuntu, Apache, SSH, Webmin, SSL",
-        "summary": "Ubuntu Server üzerinde sıfırdan güvenli bir web sunucusu kurup gerçek bir alan adını yayınlamak.",
-        "description": "Adım adım Ubuntu Server kurulumu ve temel ayarlarla başlayıp **SSH** yapılandırması ve olası zafiyetlere karşı alınması gereken önlemleri, **Webmin** ile sunucuyu web arayüzünden yönetmeyi anlattım.\n\nArdından **Apache** kurulumu ve dizin yapısı, VirtualHost ile aynı makinede birden fazla siteyi aynı port üzerinden yayınlama, **SSL/TLS** self-signed sertifika kurulumu ve HTTP'den HTTPS'e yönlendirme konularını uyguladım.",
-        "tags": [
-          "Ubuntu Server",
-          "Apache",
-          "VirtualHost",
-          "SSH",
-          "Webmin",
-          "SSL/TLS"
-        ],
-        "pdf": "uploads/projects/ubuntu-apache-ssh-webmin-ssl.pdf",
-        "date": "2026",
-        "cover": ""
-      },
-      {
-        "active": true,
-        "id": "p4",
-        "title": "Linux'un Temelleri",
-        "summary": "Linux dünyasına sağlam bir giriş: kavramlar, dizin yapısı, komutlar ve yetki yönetimi (Level 1).",
-        "description": "Linux'un aslında bir çekirdek olduğunu ve GNU/Linux kavramını anlatarak başlayan bu dokümanda **dizin yapısı**, örneklerle dosya/dizin, içerik, arşiv, yardım ve bilgi alma **komutları**, dosya yetki izinleri, **Shell yönetimi** (history, alias, PATH), **kullanıcı ve grup yönetimi** ile **sudo / sudoers** işlemlerini ele aldım.",
-        "tags": [
-          "Linux",
-          "Dizin Yapısı",
-          "Terminal Komutları",
-          "Kullanıcı & Grup",
-          "Sudo"
-        ],
-        "pdf": "uploads/projects/linux-temelleri.pdf",
-        "date": "2026",
-        "cover": ""
-      }
-    ]
-  }
+        "primaryCta": "Çalışmalarımı İncele",
+        "secondaryCta": "İletişime Geç"
+    },
+    "projects": {
+        "enabled": false,
+        "eyebrow": "Çalışmalarım",
+        "title": "Projeler",
+        "intro": "Geliştirdiğim yazılım projeleri. Şirketinizde kullanmak veya uyarlamak isterseniz benimle iletişime geçebilirsiniz.",
+        "detailLabel": "İncele",
+        "ctaTitle": "Bu projeyi şirketinizde kullanmak ister misiniz?",
+        "ctaText": "Kurulum, uyarlama veya demo için bana yazın; ihtiyacınıza göre birlikte planlayalım.",
+        "ctaLabel": "Bu proje için iletişime geç",
+        "items": [
+            {
+                "id": "sp1",
+                "active": false,
+                "title": "Kurumsal Ticket Sistemi",
+                "summary": "Bulut ortamında çalışan, kurum içi destek taleplerini tek yerden yöneten ticket sistemi.",
+                "description": "Kurum içindeki IT ve destek taleplerinin e-posta, telefon ve mesajlar arasında kaybolmaması için geliştirdiğim, **bulut ortamında** çalışan bir talep (ticket) yönetim sistemi.\n\n*Bu açıklamayı yönetim panelinden kendi projenize göre düzenleyin.*",
+                "features": [
+                    "Talep oluşturma ve takip",
+                    "Taleplerin ekip üyelerine atanması",
+                    "Durum ve öncelik yönetimi",
+                    "Bildirimler",
+                    "Raporlama"
+                ],
+                "tech": [
+                    "Cloud"
+                ],
+                "cover": "",
+                "icon": "ticket",
+                "link": "",
+                "date": "2026"
+            }
+        ]
+    },
+    "about": {
+        "eyebrow": "Tanışalım",
+        "title": "Hakkımda",
+        "photo": "uploads/images/profil.jpeg",
+        "name": "Samet Özkal",
+        "role": "Microsoft Sistemleri & Network",
+        "intro": "Merhaba! Ben Samet. 1999'da Ankara'da doğdum. 2020 yılında Isparta Uygulamalı Bilimler Üniversitesinde, Bilgisayar Programcılığı bölümünden mezun oldum hemen sonrasında askerlik hizmetimi tamamladım. IT sektöründe **Microsoft sistemleri** ve **network** alanında çalışıyorum. ",
+        "blocks": [
+            {
+                "type": "highlights",
+                "items": [
+                    {
+                        "icon": "server",
+                        "title": "Windows Server",
+                        "text": "• Kurulum, rol yönetimi ve günlük sistem yönetimi. • Dosya & Erişim Yönetimi: File Server yapılandırması, NTFS ve paylaşım (Share) izinlerinin yönetimi, Print Server yönetimi. • Bakım & Güvenlik: WSUS ile güncelleme takibi, temel yedekleme (Windows Server Backup / Veeam) süreçleri."
+                    },
+                    {
+                        "icon": "users",
+                        "title": "Active Directory",
+                        "text": "Kurulum, yapılandırma ve GPO yönetimi."
+                    },
+                    {
+                        "icon": "network",
+                        "title": "Network",
+                        "text": "• Firewall & Güvenlik (FortiGate): Güvenlik politikaları (Policy), NAT/Port Yönlendirme, Site-to-Site IPsec ve SSL VPN yapılandırması, temel Web/Application filtreleme. • Temel switch kurulumu • Sorun Giderme & Destek: L1–L3 seviyesinde ağ ve bağlantı sorunlarının giderilmesi (Troubleshooting), Wireshark ile paket analizi, Syslog ve trafik izleme."
+                    },
+                    {
+                        "icon": "terminal",
+                        "title": "Linux",
+                        "text": "Ubuntu, Apache, SSH ve SSL ile sunucu yönetimi."
+                    }
+                ],
+                "active": true
+            },
+            {
+                "type": "stats",
+                "title": "",
+                "items": [
+                    {
+                        "value": "4",
+                        "label": "Teknik doküman"
+                    },
+                    {
+                        "value": "120+",
+                        "label": "Sayfa uygulamalı anlatım"
+                    },
+                    {
+                        "value": "2",
+                        "label": "Platform: Windows & Linux",
+                        "active": false
+                    }
+                ],
+                "active": true
+            },
+            {
+                "type": "text",
+                "title": "Yetkinlikler",
+                "text": "◉ Microsoft Servisleri (Active Directory, Dns, Dhcp, IIS, File Server) Kurulum ve yönetimi\n◉ Ubuntu Server, Web Sunucusu (Apache veya Nginx), Dosya Paylaşımı (Samba) Kurulum ve Yapılandırması,\n◉ HelpDesk ( • Bilgisayar, Yazıcı, Bilgisayar Donanımı Bakım ve Onarımı, Son Kullanıcı Desteği, Ms Office Programları,)\n◉ Yedekleme ( Veeam- Acronis ) yönetimi,\n◉ Sanallaştırma ( Hyper- V, Proxmox) yönetimi,\n◉ Ağ sistemleri, Network cihazları kurulum ve bakım konusunda bilgi sahibiyim",
+                "active": true
+            },
+            {
+                "type": "quote",
+                "text": "İyi bir altyapı fark edilmez; sadece her şey çalışır.",
+                "author": "Samet Özkal",
+                "active": false
+            },
+            {
+                "type": "skills",
+                "title": "Yetkinlikler",
+                "items": [
+                    {
+                        "name": "Windows Server",
+                        "level": 85
+                    },
+                    {
+                        "name": "Active Directory & GPO",
+                        "level": 85
+                    },
+                    {
+                        "name": "DNS / DHCP",
+                        "level": 80
+                    },
+                    {
+                        "name": "Routing & VPN",
+                        "level": 70
+                    },
+                    {
+                        "name": "Linux (Ubuntu)",
+                        "level": 65
+                    }
+                ],
+                "active": false
+            },
+            {
+                "type": "timeline",
+                "title": "Yolculuğum",
+                "items": [
+                    {
+                        "date": "2023 - 2024",
+                        "title": "Lokman Hekim Üniversitesi",
+                        "text": "● Teknik servis, Arıza tespit , Bilgisayar tamiri, yazıcı ve Pc lab. kurulumu, bakımı\n● Network sistemleri arıza tespit, kurulumu, bakımı\n● LAN, WAN, yapısal kablolama, ağ yönetim yazılımları, internet, ağ aktif cihazlarının kullanımı, kurulumu, bakımı\n● Mail kurulumu ve yönetimi\n● Kabinet kurulumu"
+                    },
+                    {
+                        "date": "2024 - Halen",
+                        "title": "Desmer Güvenlik Hizmetleri",
+                        "text": "● Windows Server 2019 kurulumu\n● Active Directory kurulumu, User, Group, OU yapılandırması\n● DNS, DHCP Kurulumu\n● GPO Yapılandırması\n● Server 2016 - 2019 Upgrade\n● File Server Kurulumu, DFS Replikasyon\n● IIS Kurulumu\n● PPTP , L2TP VPN Kurulumu ve Bağlantısı\n● Windows, Mac İşletim sisteminde oluşabilecek problem çözümleri\n● POE Access point kurulumu \n● Pc donanım oluşan problem çözümleri (Disk,Ram değişimleri)\n● Fortigate Firewall kurulumu, temel yapılandırma "
+                    }
+                ],
+                "active": true
+            }
+        ]
+    },
+    "contact": {
+        "eyebrow": "Bir mesaj uzağınızdayım",
+        "title": "İletişim",
+        "text": "Bir proje, iş fırsatı ya da sadece merhaba demek için bana yazabilirsiniz.",
+        "email": "sametozkal@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/sametozkal/",
+        "location": "Türkiye",
+        "formEnabled": true,
+        "formTitle": "Mesaj gönderin",
+        "formSuccess": "Teşekkürler! Mesajınıza en kısa sürede dönüş yapacağım."
+    },
+    "footer": {
+        "text": "© 2026 Samet Özkal. Tüm hakları saklıdır."
+    },
+    "documents": {
+        "enabled": true,
+        "eyebrow": "Teknik yazılarım",
+        "title": "Dokümanlar",
+        "intro": "Hazırladığım uygulamalı teknik dokümanlar. Bir karta tıklayarak dokümanı sayfa sayfa okuyabilir veya yeni sekmede açabilirsiniz.",
+        "openLabel": "Yeni sekmede aç",
+        "items": [
+            {
+                "active": true,
+                "id": "p1",
+                "title": "Active Directory, GPO, DNS, Routing, VPN ve DHCP",
+                "summary": "Windows Server 2019 üzerinde kurumsal bir Microsoft altyapısının temel servisleri: 45 sayfalık uygulamalı rehber.",
+                "description": "𝐀𝐜𝐭𝐢𝐯𝐞 𝐃𝐢𝐫𝐞𝐜𝐭𝐨𝐫𝐲, 𝐆𝐏𝐎, 𝐃𝐍𝐒, 𝐑𝐨𝐮𝐭𝐢𝐧𝐠, 𝐕𝐏𝐍 𝐯𝐞 𝐃𝐇𝐂𝐏 kavramları hakkında çıkardığım notları sizlerle paylaşmaktan mutluluk duyarım. \nOluşturduğum LAB ortamında kendimce kurguladığım senaryo üzerinde gerçek hayat senaryolarına uygun olarak örneklendirmeler yaparak anlatım yapmaya çalıştım.\n✔️ Sysprep kavramı, sametozkal.local adında DC kurulumu, client pc’leri domaine dahil etme, GPO mantığı, kurumsal şirket düzeninde kullanılan önemli 7 GPO’nun düzenlenmesi ve yedeklenmesi,\n✔️DNS kavramı ve mantığı, Server üzerine kurulumu ve yapılandırması, Zone, Forwarder, Nslookup ve SRV kayıtları gibi önemli kavramların örneklendirmeleri, \n✔️Sunucu üzerine kurduğum Server19 makinesine RRAS servisinin kurulumu ve yapılandırması, iki ağı birbiri ile haberleştirme, VPN kavramı, kurulumu ve yapılandırması, Radius kavramı, \n✔️DC üzerine kurduğumuz DHCP kavramı, kurulumu ve yapılandırması, Split Scope, Failover, Super Scope, Multicaste Scope gibi önemli kavramları görsellendirerek anlatmaya çalıştım.aldım.",
+                "tags": [
+                    "Windows Server 2019",
+                    "Active Directory",
+                    "GPO",
+                    "DNS",
+                    "Routing & VPN",
+                    "DHCP"
+                ],
+                "pdf": "uploads/projects/active-directory-gpo-dns-routing-vpn-dhcp.pdf",
+                "date": "2025",
+                "cover": ""
+            },
+            {
+                "active": true,
+                "id": "p2",
+                "title": "Windows Server'da Temel Yönetim",
+                "summary": "Windows Server 2016 kurulumundan domain yönetimine, yedeklemeye kadar temel sistem yönetimi.",
+                "description": "Windows Server'da Temel Yönetim hakkında çıkardığım notları sizlerle paylaşmaktan mutluluk duyarım. Test ortamına kendimce oluşturduğum bir senaryo etrafında örneklendirmeler yaparak anlatmaya çalıştım\n\nWindows Server 2016 Kurulumu\nActive Directory kurulumu ve kurulum sonrası yapılması gerekenler\nWindows bilgisayarı domaine dahil etme\nOU, Kullanıcı ve Grup yönetimi örnek kurulumlar\nGPO kavramı, yönetimi ve örnek yapılandırmalar\nRoaming Profile yapılandırması\nRead-Only Domain Controller yapısının kurulumu\nBackup ve Recovery yapısı",
+                "tags": [
+                    "Windows Server 2016",
+                    "Active Directory",
+                    "OU & Kullanıcı Yönetimi",
+                    "RODC",
+                    "Backup & Recovery"
+                ],
+                "pdf": "uploads/projects/windows-server-temel-yonetim.pdf",
+                "date": "2025",
+                "cover": ""
+            },
+            {
+                "active": true,
+                "id": "p3",
+                "title": "Ubuntu, Apache, SSH, Webmin, SSL",
+                "summary": "Ubuntu Server üzerinde sıfırdan güvenli bir web sunucusu kurup gerçek bir alan adını yayınlamak.",
+                "description": "𝗨𝗯𝘂𝗻𝘁𝘂, 𝗔𝗽𝗮𝗰𝗵𝗲, 𝗦𝗦𝗛, 𝗪𝗲𝗯𝗺𝗶𝗻, 𝗦𝗦𝗟 hakkında test ortamımda uygulamalı olarak çıkardığım notları sizlerle paylaşmaktan mutluluk duyarım.\n✔️ Ubuntu server kurulumu ve kurulumdan sonra yapılması gereken temel ayarlar,\n✔️ SSH, Webmin, Apache kurulumları, apache'de dosya ve dizin mantığı,\n✔️ Virtualhost kavramı ile birden fazla siteyi yayına almak,\n✔️ Birden fazla siteyi aynı porttan yayına açmak ve gerekli DNS ayarları,\n✔️ SSL / TLS kavramları, Self-Signed sertifika kurulumu \n✔️ http'ye gelen istekleri https'e yönlendirme gibi bir çok konuyu test ederek notlar çıkardım. ",
+                "tags": [
+                    "Ubuntu Server",
+                    "Apache",
+                    "VirtualHost",
+                    "SSH",
+                    "Webmin",
+                    "SSL/TLS"
+                ],
+                "pdf": "uploads/projects/ubuntu-apache-ssh-webmin-ssl.pdf",
+                "date": "2025",
+                "cover": ""
+            },
+            {
+                "active": true,
+                "id": "p4",
+                "title": "Linux'un Temelleri",
+                "summary": "Linux dünyasına sağlam bir giriş: kavramlar, dizin yapısı, komutlar ve yetki yönetimi (Level 1).",
+                "description": "GNU/Linux kavramını anlatarak başlayan bu dokümanda **dizin yapısı**, örneklerle dosya/dizin, içerik, arşiv, yardım ve bilgi alma **komutları**, dosya yetki izinleri, **Shell yönetimi** (history, alias, PATH), **kullanıcı ve grup yönetimi** ile **sudo / sudoers** işlemlerini ele aldım.",
+                "tags": [
+                    "Linux",
+                    "Dizin Yapısı",
+                    "Terminal Komutları",
+                    "Kullanıcı & Grup",
+                    "Sudo"
+                ],
+                "pdf": "uploads/projects/linux-temelleri.pdf",
+                "date": "2024",
+                "cover": ""
+            }
+        ]
+    }
 }

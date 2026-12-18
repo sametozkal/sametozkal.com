@@ -39,7 +39,7 @@ Hosting panelinden ücretsiz SSL'i (Let's Encrypt) etkinleştir. Sonra Linux hos
 Site hosting almadan GitHub Pages üzerinden ücretsiz yayınlanabilir. `.github/workflows/pages.yml`, `main` dalına her gönderimde `site` klasörünü yayına alır. PHP gerektiren `admin`, `api` ve `private` klasörleri yayına alınmaz.
 
 1. GitHub'da repo **Settings → Pages → Build and deployment → Source** alanını **GitHub Actions** yap. (Ücretsiz hesapta Pages için repo herkese açık olmalı.)
-2. Site ücretsiz olarak **https://sametozkal.github.io/sametozkal.com/** adresinde yayınlanır. Alan adı veya hosting gerekmez.
+2. Site ücretsiz olarak **https://sametozkal.github.io/** adresinde yayınlanır. Alan adı veya hosting gerekmez.
 
 **İletişim formu:** PHP olmadığı için mesajlar FormSubmit ile doğrudan e-postana gelir (`site.json` → `contact.formEndpoint`). İlk mesajda FormSubmit e-postana bir onay bağlantısı gönderir; ona bir kez tıklaman yeterli. Alanı boşaltırsan form eski PHP yöntemine döner.
 

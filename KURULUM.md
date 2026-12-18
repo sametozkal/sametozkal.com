@@ -34,6 +34,21 @@ Hosting panelinden ücretsiz SSL'i (Let's Encrypt) etkinleştir. Sonra Linux hos
 
 > Dosyaları yükledikten hemen sonra bu adımı yap. Anahtar dosyası yalnızca senin bilgisayarında ve sunucunun erişime kapalı `private` klasöründe durur.
 
+## Ücretsiz yayın: GitHub Pages
+
+Site hosting almadan GitHub Pages üzerinden ücretsiz yayınlanabilir. `.github/workflows/pages.yml`, `main` dalına her gönderimde `site` klasörünü yayına alır. PHP gerektiren `admin`, `api` ve `private` klasörleri yayına alınmaz.
+
+1. GitHub'da repo **Settings → Pages → Build and deployment → Source** alanını **GitHub Actions** yap. (Ücretsiz hesapta Pages için repo herkese açık olmalı.)
+2. Aynı sayfada **Custom domain** alanına `sametozkal.com` yaz (repo içindeki `site/CNAME` dosyası da bunu söyler).
+3. Natro'da **DNS kayıtları**nı düzenle:
+   - `A` kayıtları, `@` için: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   - `CNAME` kaydı, `www` için: `sametozkal.github.io`
+4. DNS yayılınca Pages sayfasında **Enforce HTTPS** kutusunu işaretle.
+
+**İletişim formu:** PHP olmadığı için mesajlar FormSubmit ile doğrudan e-postana gelir (`site.json` → `contact.formEndpoint`). İlk mesajda FormSubmit e-postana bir onay bağlantısı gönderir; ona bir kez tıklaman yeterli. Alanı boşaltırsan form eski PHP yöntemine döner.
+
+**İçerik düzenleme:** Paneli bilgisayarında çalıştır: `site` klasöründe `php -S localhost:8000` yaz, `http://localhost:8000/admin/` adresini aç, kaydet, sonra değişiklikleri GitHub'a gönder. Ya da `site/data/site.json` dosyasını doğrudan GitHub'da düzenle.
+
 ## Panelden neler yapılır?
 
 | Sekme | İçerik |

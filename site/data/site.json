@@ -187,7 +187,8 @@
     "location": "Türkiye",
     "formEnabled": true,
     "formTitle": "Mesaj gönderin",
-    "formSuccess": "Teşekkürler! Mesajınız bana ulaştı, en kısa sürede dönüş yapacağım."
+    "formSuccess": "Teşekkürler! Mesajınız bana ulaştı, en kısa sürede dönüş yapacağım.",
+    "formEndpoint": "https://formsubmit.co/ajax/sametozkal@gmail.com"
   },
   "footer": {
     "text": "© 2026 Samet Özkal. Tüm hakları saklıdır."

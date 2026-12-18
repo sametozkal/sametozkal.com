@@ -392,6 +392,7 @@
         { key: 'formEnabled', label: 'İletişim formunu göster', type: 'toggle', full: true },
         { key: 'formTitle', label: 'Form başlığı' },
         { key: 'formSuccess', label: 'Gönderim sonrası mesaj', type: 'textarea', rows: 2 },
+        { key: 'formEndpoint', label: 'Form adresi (GitHub Pages için, ör. https://formsubmit.co/ajax/e-posta). Boşsa PHP kullanılır.', type: 'url', full: true },
       ], data.contact),
     ] },
     messages: { name: 'Mesajlar', icon: 'send', render: renderMessages },

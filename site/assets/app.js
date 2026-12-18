@@ -428,9 +428,16 @@ function renderContact(c, s) {
     const btn = $('button[type=submit]', form);
     btn.disabled = true; st.className = 'form-status'; st.textContent = 'Gönderiliyor…';
     try {
-      const r = await fetch('api/contact.php', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...fd, t: Date.now() - opened }) });
+      // Bot tuzağı ve çok hızlı gönderim: sessizce başarılı say
+      if (fd.website || Date.now() - opened < 3000) { form.reset(); st.className = 'form-status ok'; st.textContent = c.formSuccess || 'Mesajınız gönderildi.'; return; }
+      // c.formEndpoint varsa (statik yayın, ör. GitHub Pages) mesaj FormSubmit üzerinden e-postaya gider; yoksa PHP kullanılır.
+      const ep = c.formEndpoint ? safeUrl(c.formEndpoint) : '';
+      const payload = ep
+        ? { name: fd.name, email: fd.email, _replyto: fd.email, _subject: 'sametozkal.com: ' + (fd.subject || 'Yeni mesaj'), _template: 'table', _captcha: 'false', message: fd.message }
+        : { ...fd, t: Date.now() - opened };
+      const r = await fetch(ep || 'api/contact.php', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(payload) });
       const j = await r.json().catch(() => ({}));
-      if (!r.ok || !j.ok) throw new Error(j.error || 'Mesaj gönderilemedi.');
+      if (!r.ok || !(j.ok || j.success === true || j.success === 'true')) throw new Error(j.error || 'Mesaj gönderilemedi.');
       form.reset(); st.className = 'form-status ok'; st.textContent = c.formSuccess || 'Mesajınız gönderildi.';
     } catch (err) {
       st.className = 'form-status err';
